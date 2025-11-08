@@ -1,9 +1,13 @@
+# Python 3.11 or 3.12 recommended (Python 3.13 not fully compatible with PyTorch)
+torch>=2.0.0
+torchvision>=0.15.0
 transformers==4.46.3
 tokenizers==0.20.3
 PyMuPDF
 img2pdf
 einops
 easydict
-addict 
+addict
 Pillow
 numpy
+streamlit
